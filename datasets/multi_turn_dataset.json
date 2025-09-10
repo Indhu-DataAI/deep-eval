@@ -1,0 +1,23 @@
+[
+    {
+        "input": "Who wrote 'Pride and Prejudice'?",
+        "ground_truth": "Jane Austen wrote 'Pride and Prejudice'.",
+        "contexts": [
+            "Pride and Prejudice is a novel written by Jane Austen in 1813."
+        ]
+    },
+    {
+        "input": "When was it published?",
+        "ground_truth": "It was published in 1813.",
+        "contexts": [
+            "Pride and Prejudice is a novel written by Jane Austen in 1813."
+        ]
+    },
+    {
+        "input": "What genre does it belong to?",
+        "ground_truth": "It belongs to the genre of romantic fiction.",
+        "contexts": [
+            "Pride and Prejudice is a romantic fiction novel."
+        ]
+    }
+]

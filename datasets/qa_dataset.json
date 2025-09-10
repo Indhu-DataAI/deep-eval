@@ -1,0 +1,46 @@
+[
+  
+  { "input": "What is DeepEval?", 
+  "ground_truth": "DeepEval is an open-source evaluation framework for LLMs." 
+  },
+  { "input": "What metrics can DeepEval evaluate?", 
+  "ground_truth": "Faithfulness, Answer Relevancy, and Summary Concision." 
+  },
+  { "input": "Can DeepEval evaluate multi-turn conversations?", 
+  "ground_truth": "Yes, DeepEval can evaluate multi-turn RAG and dialogue-based LLM outputs." 
+  },
+  { "input": "Which LLMs can be evaluated using DeepEval?", 
+  "ground_truth": "DeepEval can evaluate any LLMs that produce textual outputs, including GPT and open-source models." 
+  },
+  { "input": "Is DeepEval compatible with asynchronous evaluation?", 
+  "ground_truth": "Yes, DeepEval supports asynchronous evaluation to speed up large-scale assessments." 
+  },
+  { "input": "Does DeepEval provide quantitative scores?", 
+  "ground_truth": "Yes, DeepEval generates quantitative scores along with qualitative reasoning for each metric." 
+  },
+  { "input": "Can DeepEval be used for summarization evaluation?", 
+  "ground_truth": "Yes, it can evaluate summarization using metrics like Summary Concision and Faithfulness." 
+  },
+  { "input": "Does DeepEval support custom evaluation metrics?", 
+  "ground_truth": "Yes, users can define and integrate custom evaluation metrics in DeepEval." 
+  },
+  { "input": "Is DeepEval open-source?", 
+  "ground_truth": "Yes, DeepEval is open-source and available for the community to use and contribute." 
+  },
+  { "input": "Can DeepEval evaluate generated answers against a reference?", 
+  "ground_truth": "Yes, DeepEval can compare generated answers with ground truth references to score accuracy and relevance." 
+  },
+  { "input": "Does DeepEval provide reasoning behind scores?", 
+  "ground_truth": "Yes, DeepEval provides textual reasoning explaining why a particular score was assigned." 
+  },
+  { "input": "Can DeepEval evaluate retrieval-augmented generation (RAG) models?", 
+  "ground_truth": "Yes, DeepEval can assess RAG models by considering both retrieved context and generated responses." 
+  },
+  { "input": "Is DeepEval limited to English language evaluation?", 
+  "ground_truth": "No, DeepEval can evaluate outputs in multiple languages as long as the model supports them." 
+  },
+  { "input": "What are the symptoms of fever", 
+  "ground_truth": "Cold,head ache, sore throat, eyes irritation." 
+  }
+
+]

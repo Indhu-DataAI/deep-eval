@@ -1,0 +1,27 @@
+[
+  {
+    "input": "What is the capital of France?",
+    "ground_truth": "The capital of France is Paris.",
+    "context": "France is a country in Western Europe. Its capital and largest city is Paris, which is also the country's most populous city."
+  },
+  {
+    "input": "Explain photosynthesis in plants.",
+    "ground_truth": "Photosynthesis is the process by which plants use sunlight, water, and carbon dioxide to create glucose and release oxygen.",
+    "context": "Photosynthesis is a biological process where plants convert light energy, usually from the sun, into chemical energy in the form of glucose. This process requires chlorophyll, water, and carbon dioxide, and produces oxygen as a byproduct."
+  },
+  {
+    "input": "What are the benefits of regular exercise?",
+    "ground_truth": "Regular exercise improves cardiovascular health, strengthens muscles and bones, enhances mental health, and helps maintain a healthy weight.",
+    "context": "Exercise is physical activity that enhances or maintains fitness and overall health. It includes activities like running, swimming, weightlifting, and sports. Regular physical activity has numerous health benefits including improved heart health, stronger muscles, better mental health, and weight management."
+  },
+  {
+    "input": "How does machine learning work?",
+    "ground_truth": "Machine learning is a method where computers learn patterns from data to make predictions or decisions without being explicitly programmed for each specific task.",
+    "context": "Machine learning is a subset of artificial intelligence (AI) that involves training algorithms on data to recognize patterns and make predictions. The system learns from examples and improves its performance over time without being explicitly programmed for every scenario."
+  },
+  {
+    "input": "What causes climate change?",
+    "ground_truth": "Climate change is primarily caused by human activities that increase greenhouse gas emissions, particularly carbon dioxide from burning fossil fuels.",
+    "context": "Climate change refers to long-term shifts in global temperatures and weather patterns. While climate changes naturally, scientific evidence shows that human activities, especially burning fossil fuels like coal, oil and gas, have been the dominant driver of climate change since the 1800s."
+  }
+]

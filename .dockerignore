@@ -1,0 +1,25 @@
+# Root .dockerignore for RAG Evaluation Project
+.git
+.gitignore
+README.md
+.env.example
+docker-compose.override.yml
+.DS_Store
+
+# Backend specific
+backend/__pycache__
+backend/*.pyc
+backend/.env.local
+backend/results.csv
+
+# Frontend specific  
+frontend/node_modules
+frontend/dist
+frontend/.env.local
+
+# Development files
+*.log
+.vscode/
+.idea/
+*.swp
+*.swo

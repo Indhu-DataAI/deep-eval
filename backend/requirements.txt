@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+deepeval
+pydantic
+pandas
+langchain_community
+langchain_openai
+langchain
+python-dotenv
+faiss-cpu
+python-multipart   

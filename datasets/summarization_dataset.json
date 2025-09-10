@@ -1,0 +1,10 @@
+[
+  {
+    "input": "DeepEval is an open-source evaluation framework for LLMs. It provides metrics like Faithfulness, Answer Relevancy, and Summary Concision.",
+    "ground_truth": "DeepEval is an open-source framework that evaluates LLMs with metrics like Faithfulness, Answer Relevancy, and Summary Concision."
+  },
+  {
+    "input": "It is used to evaluate RAG agents such as QA, Summarization, and Multi-turn.",
+    "ground_truth": "DeepEval evaluates RAG agents including QA, Summarization, and Multi-turn."
+  }
+]
