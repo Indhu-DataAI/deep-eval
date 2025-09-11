@@ -85,7 +85,7 @@ function App() {
       formData.append("model_name", "gpt-4o-mini");
       formData.append("file", uploadedFile);
 
-      const response = await fetch("http://localhost:8000/evaluate", {
+      const response = await fetch("ttps://deep-eval-backend.onrender.com/evaluate", {
         method: "POST",
         body: formData,
       });
