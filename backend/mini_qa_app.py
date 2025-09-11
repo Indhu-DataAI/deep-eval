@@ -1,4 +1,5 @@
 # mini_qa_app.py
+import os
 from dotenv import load_dotenv
 load_dotenv()  # Load environment variables
 
@@ -14,21 +15,29 @@ docs = [
     "Faithfulness, Answer Relevancy, and Summary Concision are common metrics."
 ]
 
-# --- Split + Embed ---
-splitter = CharacterTextSplitter(chunk_size=200, chunk_overlap=0)
-documents = splitter.create_documents(docs)
-
-embeddings = OpenAIEmbeddings(model="text-embedding-3-small")  # 🔹 Replace with HuggingFaceEmbeddings if you want
-vectorstore = FAISS.from_documents(documents, embeddings)
-
-# --- LLM + QA Chain ---
-llm = ChatOpenAI(model="gpt-4o-mini", temperature=0)  # 🔹 Replace with Mistral/Mixtral if needed
-qa_chain = RetrievalQA.from_chain_type(
-    llm=llm,
-    retriever=vectorstore.as_retriever(),
-    chain_type="stuff"
-)
-
-# --- Wrapper Function ---
 def run_mini_qa(query: str) -> str:
-    return qa_chain.run(query)
+    try:
+        # Check if OpenAI API key is available
+        if not os.getenv("OPENAI_API_KEY"):
+            return "Error: OPENAI_API_KEY not configured"
+        
+        # --- Split + Embed ---
+        splitter = CharacterTextSplitter(chunk_size=200, chunk_overlap=0)
+        documents = splitter.create_documents(docs)
+
+        embeddings = OpenAIEmbeddings(model="text-embedding-3-small")
+        vectorstore = FAISS.from_documents(documents, embeddings)
+
+        # --- LLM + QA Chain ---
+        llm = ChatOpenAI(model="gpt-4o-mini", temperature=0)
+        qa_chain = RetrievalQA.from_chain_type(
+            llm=llm,
+            retriever=vectorstore.as_retriever(),
+            chain_type="stuff"
+        )
+
+        # --- Run Query ---
+        return qa_chain.run(query)
+        
+    except Exception as e:
+        return f"Error in QA processing: {str(e)}"
